@@ -3,6 +3,7 @@ set $mod Mod4
 
 exec_always autotiling 
 
+font pango: SourceCodePro Medium 16
 
 #input
 input * {
